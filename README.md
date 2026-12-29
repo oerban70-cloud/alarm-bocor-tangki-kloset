@@ -15,7 +15,8 @@ YF-S201 (1–30 liter/menit) bisa lolos. Listrik mati: katup bola
 bermotor bertahan di posisi terakhir. Stop kran manual bawaan
 kloset tetap wajib ada.
 
-Video YouTube: link menyusul setelah upload.
+Video Short: https://youtube.com/shorts/RP_1wBut1rY
+Video tutorial lengkap: https://www.youtube.com/watch?v=EnjflgFZ7NA
 Channel: Sagalana — https://www.youtube.com/@sagalana8347
 
 ## Cara kerja
