@@ -19,6 +19,8 @@
  * menutup sendiri, tidak membuka sendiri). Stop kran manual
  * bawaan kloset tetap wajib ada.
  *
+ * Video YouTube (Short): https://youtube.com/shorts/RP_1wBut1rY
+ * Video tutorial lengkap: https://www.youtube.com/watch?v=EnjflgFZ7NA
  * Channel: Sagalana — https://www.youtube.com/@sagalana8347
  */
 
